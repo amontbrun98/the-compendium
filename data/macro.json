@@ -262,14 +262,14 @@
       "label": "International developed sovereign ex-US ETF",
       "latest": 21.139999389648438,
       "1mo_pct": -0.8680204466760322,
-      "3mo_pct": -2.4289396585723155
+      "3mo_pct": -2.428931069085849
     },
     "em_sovereign": {
       "ticker": "EMB",
       "label": "USD EM sovereign bond ETF",
       "latest": 91.13999938964844,
       "1mo_pct": -0.7677314549766279,
-      "3mo_pct": -2.6293312106038247
+      "3mo_pct": -2.6293391472555494
     },
     "intl_treasury": {
       "ticker": "IGOV",
@@ -369,7 +369,7 @@
     "long_end_source": "FRED DGS30-DGS10",
     "term_premium_10y": 0.8888,
     "tlt_gold_30d_corr": null,
-    "us_intl_sov_spread_3mo": 1.6744952931143864,
+    "us_intl_sov_spread_3mo": 1.6744867036279198,
     "yen_3mo_pct": 0.33187533049603424,
     "gold_3mo_pct": -18.217617961641697,
     "foreign_treasuries_value": 9355.0,
@@ -411,6 +411,6 @@
     "flags": [],
     "explainer": "Tracks the cross-border transmission channel. Long-end curve slope is the term-premium signal. TLT-gold correlation flags flight-to-safety. International 10Y yields proxy the relative incentive for foreign investors to repatriate from USTs (when their own yields rise) or flee to USTs (when they fall sharply). Spreads vs US 10Y are the carry signal. 30Y data for non-US sovereigns is paywalled; update manual_30y quarterly."
   },
-  "asof": "2026-11-28T03:49:52.695692Z",
+  "asof": "2026-11-30T03:10:19.068398Z",
   "fred_key_present": true
 }
