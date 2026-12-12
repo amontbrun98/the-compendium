@@ -50,35 +50,35 @@
     },
     "fed_funds": {
       "series_id": "DFF",
-      "latest_date": "2026-12-09",
-      "latest_value": 3.89,
-      "prev_date": "2026-12-08",
+      "latest_date": "2026-12-10",
+      "latest_value": 4.14,
+      "prev_date": "2026-12-09",
       "prev_value": 3.89,
-      "trend": "flat"
+      "trend": "up"
     },
     "ten_year": {
       "series_id": "DGS10",
-      "latest_date": "2026-12-09",
-      "latest_value": 4.92,
-      "prev_date": "2026-12-08",
-      "prev_value": 5.01,
-      "trend": "down"
+      "latest_date": "2026-12-10",
+      "latest_value": 4.93,
+      "prev_date": "2026-12-09",
+      "prev_value": 4.92,
+      "trend": "up"
     },
     "real_ten_year": {
       "series_id": "DFII10",
-      "latest_date": "2026-12-09",
-      "latest_value": 2.81,
-      "prev_date": "2026-12-08",
-      "prev_value": 2.88,
+      "latest_date": "2026-12-10",
+      "latest_value": 2.8,
+      "prev_date": "2026-12-09",
+      "prev_value": 2.81,
       "trend": "down"
     },
     "yield_curve_10_2": {
       "series_id": "T10Y2Y",
-      "latest_date": "2026-12-10",
-      "latest_value": 0.15,
-      "prev_date": "2026-12-09",
-      "prev_value": 0.14,
-      "trend": "up"
+      "latest_date": "2026-12-11",
+      "latest_value": 0.14,
+      "prev_date": "2026-12-10",
+      "prev_value": 0.15,
+      "trend": "down"
     },
     "dxy": {
       "series_id": "DTWEXBGS",
@@ -90,11 +90,11 @@
     },
     "breakeven_5y": {
       "series_id": "T5YIE",
-      "latest_date": "2026-12-10",
-      "latest_value": 2.14,
-      "prev_date": "2026-12-09",
+      "latest_date": "2026-12-11",
+      "latest_value": 2.09,
+      "prev_date": "2026-12-10",
       "prev_value": 2.14,
-      "trend": "flat"
+      "trend": "down"
     },
     "m2_yoy": {
       "series_id": "M2SL",
@@ -106,18 +106,18 @@
     },
     "hy_spread": {
       "series_id": "BAMLH0A0HYM2",
-      "latest_date": "2026-12-09",
-      "latest_value": 3.65,
-      "prev_date": "2026-12-08",
-      "prev_value": 3.6,
+      "latest_date": "2026-12-10",
+      "latest_value": 3.76,
+      "prev_date": "2026-12-09",
+      "prev_value": 3.65,
       "trend": "up"
     },
     "thirty_year": {
       "series_id": "DGS30",
-      "latest_date": "2026-12-09",
-      "latest_value": 5.31,
-      "prev_date": "2026-12-08",
-      "prev_value": 5.38,
+      "latest_date": "2026-12-10",
+      "latest_value": 5.3,
+      "prev_date": "2026-12-09",
+      "prev_value": 5.31,
       "trend": "down"
     },
     "term_premium_10y": {
@@ -169,128 +169,128 @@
     "equities": {
       "ticker": "SPY",
       "label": "S&P 500 ETF",
-      "latest": 703.5,
-      "1mo_pct": -7.411062994633911,
-      "3mo_pct": -7.725214790776381
+      "latest": 705.2899780273438,
+      "1mo_pct": -6.845680661467868,
+      "3mo_pct": -7.075836375862476
     },
     "nasdaq": {
       "ticker": "QQQ",
       "label": "Nasdaq 100 ETF",
-      "latest": 632.5999755859375,
-      "1mo_pct": -8.36930804603514,
-      "3mo_pct": -11.41741967498211
+      "latest": 640.5700073242188,
+      "1mo_pct": -6.91689215862702,
+      "3mo_pct": -9.580429581523742
     },
     "longbonds": {
       "ticker": "TLT",
       "label": "20+yr Treasury ETF",
-      "latest": 81.55000305175781,
-      "1mo_pct": 1.1819891905154645,
-      "3mo_pct": 2.080133059449585
+      "latest": 81.77999877929688,
+      "1mo_pct": 2.994706553425419,
+      "3mo_pct": 2.2921347113689094
     },
     "midbonds": {
       "ticker": "IEF",
       "label": "7-10yr Treasury ETF",
-      "latest": 91.5199966430664,
-      "1mo_pct": 0.9749844316635503,
-      "3mo_pct": 1.5896678870538805
+      "latest": 91.7300033569336,
+      "1mo_pct": 2.0256831887396576,
+      "3mo_pct": 1.9123686038057919
     },
     "tips": {
       "ticker": "TIP",
       "label": "TIPS ETF",
-      "latest": 104.94999694824219,
-      "1mo_pct": 0.4172540944504366,
-      "3mo_pct": 0.01791538499682499
+      "latest": 104.9000015258789,
+      "1mo_pct": 0.8388438758977212,
+      "3mo_pct": -0.010842891949813804
     },
     "gold": {
       "ticker": "GLD",
       "label": "Gold ETF",
-      "latest": 338.1400146484375,
-      "1mo_pct": -7.402031323868819,
-      "3mo_pct": -15.204247068641784
+      "latest": 340.7900085449219,
+      "1mo_pct": -3.9730636314136425,
+      "3mo_pct": -13.249666092604118
     },
     "commodities": {
       "ticker": "DBC",
       "label": "Broad commodities ETF",
-      "latest": 29.309999465942383,
-      "1mo_pct": -4.9610916960943,
-      "3mo_pct": -11.610375148328567
+      "latest": 28.729999542236328,
+      "1mo_pct": -7.05273476524555,
+      "3mo_pct": -13.333338703444875
     },
     "dollar": {
       "ticker": "UUP",
       "label": "Dollar bullish ETF",
-      "latest": 30.270000457763672,
-      "1mo_pct": 3.1345828427136624,
-      "3mo_pct": 7.83755178787946
+      "latest": 30.170000076293945,
+      "1mo_pct": 2.549286193253053,
+      "3mo_pct": 7.099751489468642
     },
     "em": {
       "ticker": "EEM",
       "label": "EM equities ETF",
-      "latest": 57.0,
-      "1mo_pct": -8.123792458336244,
-      "3mo_pct": -15.978769049308116
+      "latest": 57.29999923706055,
+      "1mo_pct": -6.28066763317312,
+      "3mo_pct": -13.16866026370953
     },
     "intl_dev": {
       "ticker": "EFA",
       "label": "Intl developed equities ETF",
-      "latest": 98.5,
-      "1mo_pct": -5.885728498535792,
-      "3mo_pct": -7.685095766422401
+      "latest": 98.44000244140625,
+      "1mo_pct": -5.355253899070911,
+      "3mo_pct": -7.000468719445929
     },
     "vix": {
       "ticker": "^VIX",
       "label": "VIX index",
-      "latest": 25.690000534057617,
-      "1mo_pct": 33.108816319156965,
-      "3mo_pct": 62.18434524358551
+      "latest": 23.25,
+      "1mo_pct": 20.466326005622438,
+      "3mo_pct": 46.780301616357534
     },
     "us_30y_yield": {
       "ticker": "^TYX",
       "label": "US 30-year Treasury yield (index)",
-      "latest": 5.302999973297119,
-      "1mo_pct": -0.9895439474531864,
-      "3mo_pct": -1.081889331798247
+      "latest": 5.267000198364258,
+      "1mo_pct": -3.055400086380111,
+      "3mo_pct": -1.6249512831675195
     },
     "us_10y_yield": {
       "ticker": "^TNX",
       "label": "US 10-year Treasury yield (index)",
-      "latest": 4.928999900817871,
-      "1mo_pct": -1.380557065614052,
-      "3mo_pct": -0.3033953719981053
+      "latest": 4.882999897003174,
+      "1mo_pct": -4.3111945905755515,
+      "3mo_pct": -1.8492464199592606
     },
     "intl_sovereign": {
       "ticker": "BWX",
       "label": "International developed sovereign ex-US ETF",
-      "latest": 20.90999984741211,
-      "1mo_pct": -1.3482426574020656,
-      "3mo_pct": -3.3511299499778713
+      "latest": 21.030000686645508,
+      "1mo_pct": -0.21835481843509585,
+      "3mo_pct": -2.34789597794679
     },
     "em_sovereign": {
       "ticker": "EMB",
       "label": "USD EM sovereign bond ETF",
-      "latest": 90.1500015258789,
-      "1mo_pct": -1.6076007054923958,
-      "3mo_pct": -2.0396988171202612
+      "latest": 90.08999633789062,
+      "1mo_pct": -0.8872432407569519,
+      "3mo_pct": -1.9788877686158113
     },
     "intl_treasury": {
       "ticker": "IGOV",
       "label": "International Treasury ex-US ETF",
-      "latest": 39.380001068115234,
-      "1mo_pct": -1.7955048214540859,
-      "3mo_pct": -3.7634339436476316
+      "latest": 39.65999984741211,
+      "1mo_pct": -0.07558271689303009,
+      "3mo_pct": -2.603146712952653
     },
     "yen": {
       "ticker": "FXY",
       "label": "Japanese yen ETF (JGB / BoJ proxy)",
-      "latest": 56.630001068115234,
-      "1mo_pct": -1.1520332289490787,
-      "3mo_pct": -5.110588507815461
+      "latest": 56.77000045776367,
+      "1mo_pct": -0.855742015600558,
+      "3mo_pct": -4.475853666082596
     },
     "sterling": {
       "ticker": "FXB",
       "label": "British pound ETF (gilt / UK fiscal proxy)",
-      "latest": 124.0,
-      "1mo_pct": -2.6352343159692038,
-      "3mo_pct": -4.126365702463741
+      "latest": 124.18000030517578,
+      "1mo_pct": -2.2487297426045716,
+      "3mo_pct": -3.846665979822861
     }
   },
   "regime": {
@@ -328,7 +328,7 @@
     {
       "key": "real_ten_year",
       "label": "10y real yield",
-      "value": 2.81,
+      "value": 2.8,
       "units": "%",
       "threshold": 2.0,
       "status": "flag",
@@ -337,7 +337,7 @@
     {
       "key": "hy_spread",
       "label": "HY credit spread (OAS)",
-      "value": 3.65,
+      "value": 3.76,
       "units": "%",
       "threshold": 6.0,
       "status": "ok",
@@ -346,7 +346,7 @@
     {
       "key": "yield_curve_10_2",
       "label": "10y-2y curve (inverted if <0)",
-      "value": 0.15,
+      "value": 0.14,
       "units": "pp",
       "threshold": 0,
       "status": "ok",
@@ -365,13 +365,13 @@
     "note": "Holds bonds in deflationary regimes, gold/commodities in inflationary regimes, equities in growth regimes - designed to perform across all four quadrants."
   },
   "capital_migration": {
-    "long_end_slope_pp": 0.3899999999999997,
+    "long_end_slope_pp": 0.3700000000000001,
     "long_end_source": "FRED DGS30-DGS10",
     "term_premium_10y": 0.9048,
     "tlt_gold_30d_corr": null,
-    "us_intl_sov_spread_3mo": 5.431263009427456,
-    "yen_3mo_pct": -5.110588507815461,
-    "gold_3mo_pct": -15.204247068641784,
+    "us_intl_sov_spread_3mo": 4.640030689315699,
+    "yen_3mo_pct": -4.475853666082596,
+    "gold_3mo_pct": -13.249666092604118,
     "foreign_treasuries_value": 9355.0,
     "foreign_treasuries_trend": "up",
     "sovereigns_10y": [
@@ -380,7 +380,7 @@
         "yield_10y": 2.755,
         "trend": "down",
         "latest_date": "2026-10-01",
-        "spread_vs_us_10y": -2.165,
+        "spread_vs_us_10y": -2.175,
         "signal": null
       },
       {
@@ -388,7 +388,7 @@
         "yield_10y": 5.3393,
         "trend": "up",
         "latest_date": "2026-10-01",
-        "spread_vs_us_10y": 0.4192999999999998,
+        "spread_vs_us_10y": 0.4093,
         "signal": "Fiscal stress \u2014 UK pension/LDI risk if extreme"
       },
       {
@@ -396,13 +396,13 @@
         "yield_10y": 3.4159090909,
         "trend": "down",
         "latest_date": "2026-10-01",
-        "spread_vs_us_10y": -1.5040909090999999,
+        "spread_vs_us_10y": -1.5140909090999997,
         "signal": null
       }
     ],
     "manual_30y": {
       "_doc": "FRED's international yield series only go to 10Y. Update these quarterly from tradingeconomics.com / worldgovernmentbonds.com. Set value=null when unsure.",
-      "us_30y": 5.31,
+      "us_30y": 5.3,
       "japan_30y": null,
       "uk_30y": null,
       "china_30y": null,
@@ -411,6 +411,6 @@
     "flags": [],
     "explainer": "Tracks the cross-border transmission channel. Long-end curve slope is the term-premium signal. TLT-gold correlation flags flight-to-safety. International 10Y yields proxy the relative incentive for foreign investors to repatriate from USTs (when their own yields rise) or flee to USTs (when they fall sharply). Spreads vs US 10Y are the carry signal. 30Y data for non-US sovereigns is paywalled; update manual_30y quarterly."
   },
-  "asof": "2026-12-11T11:30:07.235779Z",
+  "asof": "2026-12-12T11:48:06.954266Z",
   "fred_key_present": true
 }
