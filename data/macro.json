@@ -185,7 +185,7 @@
       "label": "20+yr Treasury ETF",
       "latest": 81.77999877929688,
       "1mo_pct": 2.994706553425419,
-      "3mo_pct": 2.2921347113689094
+      "3mo_pct": 2.29214447311481
     },
     "midbonds": {
       "ticker": "IEF",
@@ -199,7 +199,7 @@
       "label": "TIPS ETF",
       "latest": 104.9000015258789,
       "1mo_pct": 0.8388438758977212,
-      "3mo_pct": -0.010842891949813804
+      "3mo_pct": -0.01083562050980813
     },
     "gold": {
       "ticker": "GLD",
@@ -239,9 +239,9 @@
     "vix": {
       "ticker": "^VIX",
       "label": "VIX index",
-      "latest": 23.25,
-      "1mo_pct": 20.466326005622438,
-      "3mo_pct": 46.780301616357534
+      "latest": 22.8799991607666,
+      "1mo_pct": -0.13095018265090186,
+      "3mo_pct": 33.801161697986416
     },
     "us_30y_yield": {
       "ticker": "^TYX",
@@ -290,7 +290,7 @@
       "label": "British pound ETF (gilt / UK fiscal proxy)",
       "latest": 124.18000030517578,
       "1mo_pct": -2.2487297426045716,
-      "3mo_pct": -3.846665979822861
+      "3mo_pct": -3.8466773403126764
     }
   },
   "regime": {
@@ -369,7 +369,7 @@
     "long_end_source": "FRED DGS30-DGS10",
     "term_premium_10y": 0.9048,
     "tlt_gold_30d_corr": null,
-    "us_intl_sov_spread_3mo": 4.640030689315699,
+    "us_intl_sov_spread_3mo": 4.6400404510616,
     "yen_3mo_pct": -4.475853666082596,
     "gold_3mo_pct": -13.249666092604118,
     "foreign_treasuries_value": 9355.0,
@@ -411,6 +411,6 @@
     "flags": [],
     "explainer": "Tracks the cross-border transmission channel. Long-end curve slope is the term-premium signal. TLT-gold correlation flags flight-to-safety. International 10Y yields proxy the relative incentive for foreign investors to repatriate from USTs (when their own yields rise) or flee to USTs (when they fall sharply). Spreads vs US 10Y are the carry signal. 30Y data for non-US sovereigns is paywalled; update manual_30y quarterly."
   },
-  "asof": "2026-12-12T11:48:06.954266Z",
+  "asof": "2026-12-14T09:52:20.172389Z",
   "fred_key_present": true
 }
