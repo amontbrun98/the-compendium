@@ -169,72 +169,72 @@
     "equities": {
       "ticker": "SPY",
       "label": "S&P 500 ETF",
-      "latest": NaN,
-      "1mo_pct": NaN,
+      "latest": 727.3900146484375,
+      "1mo_pct": 1.9405084332425382,
       "3mo_pct": NaN
     },
     "nasdaq": {
       "ticker": "QQQ",
       "label": "Nasdaq 100 ETF",
-      "latest": NaN,
-      "1mo_pct": NaN,
-      "3mo_pct": NaN
+      "latest": 677.9000244140625,
+      "1mo_pct": 5.094265085275973,
+      "3mo_pct": -8.573502474925599
     },
     "longbonds": {
       "ticker": "TLT",
       "label": "20+yr Treasury ETF",
-      "latest": NaN,
-      "1mo_pct": NaN,
-      "3mo_pct": NaN
+      "latest": 80.33999633789062,
+      "1mo_pct": 0.7956099262912852,
+      "3mo_pct": -0.17398390338427827
     },
     "midbonds": {
       "ticker": "IEF",
       "label": "7-10yr Treasury ETF",
-      "latest": NaN,
-      "1mo_pct": NaN,
-      "3mo_pct": NaN
+      "latest": 90.94999694824219,
+      "1mo_pct": 0.8481447990443147,
+      "3mo_pct": 1.1725270671139487
     },
     "tips": {
       "ticker": "TIP",
       "label": "TIPS ETF",
-      "latest": NaN,
-      "1mo_pct": NaN,
-      "3mo_pct": NaN
+      "latest": 104.2300033569336,
+      "1mo_pct": -0.05324490689201378,
+      "3mo_pct": -0.5178641542496365
     },
     "gold": {
       "ticker": "GLD",
       "label": "Gold ETF",
-      "latest": NaN,
-      "1mo_pct": NaN,
-      "3mo_pct": NaN
+      "latest": 333.989990234375,
+      "1mo_pct": -0.3550338526790653,
+      "3mo_pct": -16.16296346684831
     },
     "commodities": {
       "ticker": "DBC",
       "label": "Broad commodities ETF",
-      "latest": NaN,
-      "1mo_pct": NaN,
-      "3mo_pct": NaN
+      "latest": 29.170000076293945,
+      "1mo_pct": -1.5192462869325851,
+      "3mo_pct": -10.46654868972533
     },
     "dollar": {
       "ticker": "UUP",
       "label": "Dollar bullish ETF",
-      "latest": NaN,
-      "1mo_pct": NaN,
-      "3mo_pct": NaN
+      "latest": 30.489999771118164,
+      "1mo_pct": 2.902465861323078,
+      "3mo_pct": 7.057585186758764
     },
     "em": {
       "ticker": "EEM",
       "label": "EM equities ETF",
-      "latest": NaN,
-      "1mo_pct": NaN,
-      "3mo_pct": NaN
+      "latest": 57.04999923706055,
+      "1mo_pct": 1.940558352566213,
+      "3mo_pct": -15.950504741573058
     },
     "intl_dev": {
       "ticker": "EFA",
       "label": "Intl developed equities ETF",
-      "latest": NaN,
-      "1mo_pct": NaN,
-      "3mo_pct": NaN
+      "latest": 97.66000366210938,
+      "1mo_pct": -0.5208156855235679,
+      "3mo_pct": -7.4102112485036065
     },
     "vix": {
       "ticker": "^VIX",
@@ -260,37 +260,37 @@
     "intl_sovereign": {
       "ticker": "BWX",
       "label": "International developed sovereign ex-US ETF",
-      "latest": NaN,
-      "1mo_pct": NaN,
-      "3mo_pct": NaN
+      "latest": 20.809999465942383,
+      "1mo_pct": -0.6033166564282766,
+      "3mo_pct": -2.78627881446023
     },
     "em_sovereign": {
       "ticker": "EMB",
       "label": "USD EM sovereign bond ETF",
-      "latest": NaN,
-      "1mo_pct": NaN,
-      "3mo_pct": NaN
+      "latest": 89.72000122070312,
+      "1mo_pct": 0.3343859540152705,
+      "3mo_pct": -2.4647276081656178
     },
     "intl_treasury": {
       "ticker": "IGOV",
       "label": "International Treasury ex-US ETF",
-      "latest": NaN,
-      "1mo_pct": NaN,
-      "3mo_pct": NaN
+      "latest": 37.88999938964844,
+      "1mo_pct": -0.5940058580929164,
+      "3mo_pct": -3.556593808267594
     },
     "yen": {
       "ticker": "FXY",
       "label": "Japanese yen ETF (JGB / BoJ proxy)",
-      "latest": NaN,
-      "1mo_pct": NaN,
-      "3mo_pct": NaN
+      "latest": 56.599998474121094,
+      "1mo_pct": -1.3593631569790432,
+      "3mo_pct": -2.7491447901100474
     },
     "sterling": {
       "ticker": "FXB",
       "label": "British pound ETF (gilt / UK fiscal proxy)",
-      "latest": NaN,
-      "1mo_pct": NaN,
-      "3mo_pct": NaN
+      "latest": 122.76000213623047,
+      "1mo_pct": -2.3770211520512063,
+      "3mo_pct": -4.007180251908982
     }
   },
   "regime": {
@@ -369,9 +369,9 @@
     "long_end_source": "FRED DGS30-DGS10",
     "term_premium_10y": 0.8474,
     "tlt_gold_30d_corr": null,
-    "us_intl_sov_spread_3mo": NaN,
-    "yen_3mo_pct": NaN,
-    "gold_3mo_pct": NaN,
+    "us_intl_sov_spread_3mo": 2.612294911075952,
+    "yen_3mo_pct": -2.7491447901100474,
+    "gold_3mo_pct": -16.16296346684831,
     "foreign_treasuries_value": 9298.5,
     "foreign_treasuries_trend": "down",
     "sovereigns_10y": [
@@ -416,6 +416,6 @@
     ],
     "explainer": "Tracks the cross-border transmission channel. Long-end curve slope is the term-premium signal. TLT-gold correlation flags flight-to-safety. International 10Y yields proxy the relative incentive for foreign investors to repatriate from USTs (when their own yields rise) or flee to USTs (when they fall sharply). Spreads vs US 10Y are the carry signal. 30Y data for non-US sovereigns is paywalled; update manual_30y quarterly."
   },
-  "asof": "2026-12-19T01:09:01.324225Z",
+  "asof": "2026-12-21T00:56:39.605729Z",
   "fred_key_present": true
 }
