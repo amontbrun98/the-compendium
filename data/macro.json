@@ -185,14 +185,14 @@
       "label": "20+yr Treasury ETF",
       "latest": 79.66999816894531,
       "1mo_pct": -2.34209565278789,
-      "3mo_pct": 2.08862900989093
+      "3mo_pct": 2.0886389903392866
     },
     "midbonds": {
       "ticker": "IEF",
       "label": "7-10yr Treasury ETF",
       "latest": 90.7300033569336,
       "1mo_pct": -0.7508762629428123,
-      "3mo_pct": 2.2174399540938916
+      "3mo_pct": 2.2174487400531184
     },
     "tips": {
       "ticker": "TIP",
@@ -269,7 +269,7 @@
       "label": "USD EM sovereign bond ETF",
       "latest": 89.95999908447266,
       "1mo_pct": 0.1481680668386165,
-      "3mo_pct": -0.5063350311579118
+      "3mo_pct": -0.5063434263657518
     },
     "intl_treasury": {
       "ticker": "IGOV",
@@ -290,7 +290,7 @@
       "label": "British pound ETF (gilt / UK fiscal proxy)",
       "latest": 123.16999816894531,
       "1mo_pct": -2.2139827358033215,
-      "3mo_pct": -2.931534006561687
+      "3mo_pct": -2.9315398429132555
     }
   },
   "regime": {
@@ -369,7 +369,7 @@
     "long_end_source": "FRED DGS30-DGS10",
     "term_premium_10y": 0.8779,
     "tlt_gold_30d_corr": null,
-    "us_intl_sov_spread_3mo": 3.7653661264499316,
+    "us_intl_sov_spread_3mo": 3.7653761068982883,
     "yen_3mo_pct": -2.9331030992289175,
     "gold_3mo_pct": -15.497826860820963,
     "foreign_treasuries_value": 9298.5,
@@ -416,6 +416,6 @@
     ],
     "explainer": "Tracks the cross-border transmission channel. Long-end curve slope is the term-premium signal. TLT-gold correlation flags flight-to-safety. International 10Y yields proxy the relative incentive for foreign investors to repatriate from USTs (when their own yields rise) or flee to USTs (when they fall sharply). Spreads vs US 10Y are the carry signal. 30Y data for non-US sovereigns is paywalled; update manual_30y quarterly."
   },
-  "asof": "2026-12-26T02:10:57.833347Z",
+  "asof": "2026-12-28T01:58:00.472037Z",
   "fred_key_present": true
 }
